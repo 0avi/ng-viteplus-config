@@ -1,12 +1,20 @@
 {
   "name": "ng-viteplus-config",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "lint": "vp lint",
+    "lint:fix": "vp lint --fix",
+    "lint:html": "eslint src/**/*.html",
+    "lint:styles": "stylelint src/**/*.{css,scss}",
+    "lint:styles:fix": "stylelint src/**/*.{css,scss} --fix",
+    "format": "vp fmt --check",
+    "format:fix": "vp fmt",
+    "postinstall": "node -e require('fs').cpSync('scripts/pre-commit','.git/hooks/pre-commit');"
   },
   "private": true,
   "packageManager": "pnpm@10.33.0",
@@ -21,12 +29,22 @@
     "tslib": "^2.3.0"
   },
   "devDependencies": {
+    "@angular-eslint/eslint-plugin": "^21.3.1",
+    "@angular-eslint/eslint-plugin-template": "^21.3.1",
+    "@angular-eslint/template-parser": "^21.3.1",
     "@angular/build": "^21.2.5",
     "@angular/cli": "^21.2.5",
     "@angular/compiler-cli": "^21.2.0",
+    "@typescript-eslint/utils": "^8.58.0",
+    "eslint": "^10.1.0",
+    "jiti": "^2.6.1",
     "jsdom": "^28.0.0",
-    "prettier": "^3.8.1",
+    "stylelint": "^17.6.0",
+    "stylelint-config-recess-order": "^7.7.0",
+    "stylelint-config-standard-scss": "^17.0.0",
+    "stylelint-order": "^8.1.1",
     "typescript": "~5.9.2",
+    "vite-plus": "^0.1.15",
     "vitest": "^4.0.8"
   }
 }

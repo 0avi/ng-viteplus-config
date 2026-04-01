@@ -1,0 +1,88 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "typescript",
+    "import"
+  ],
+  "jsPlugins": [
+    "@angular-eslint/eslint-plugin"
+  ],
+  "ignorePatterns": [
+    "dist/**",
+    ".angular/**",
+    "node_modules/**"
+  ],
+  "env": {
+    "browser": true,
+    "es2021": true
+  },
+  "categories": {
+    "correctness": "warn"
+  },
+  "rules": {
+    "no-debugger": "error",
+    "no-eval": "error",
+    "no-var": "error",
+    "prefer-const": "error",
+    "eqeqeq": "error",
+    "no-fallthrough": "error",
+    "no-constant-binary-expression": "error",
+    "no-self-assign": "error",
+    "no-self-compare": "error",
+    "no-constant-condition": "warn",
+    "no-unsafe-optional-chaining": "error",
+    "no-loss-of-precision": "warn",
+    "no-duplicate-enum-values": "error",
+    "no-dupe-else-if": "error",
+    "no-console": "warn",
+    "no-alert": "error",
+    "no-caller": "error",
+    "no-new-wrappers": "error",
+    "no-throw-literal": "error",
+    "no-useless-escape": "warn",
+    "@typescript-eslint/no-unused-vars": "warn",
+    "@typescript-eslint/no-non-null-assertion": "warn",
+    "@typescript-eslint/no-wrapper-object-types": "warn",
+    "@typescript-eslint/no-explicit-any": "warn",
+    "@typescript-eslint/no-empty-interface": "warn",
+    "import/no-duplicates": "warn",
+    "import/no-self-import": "error",
+    "@angular-eslint/no-output-native": "error",
+    "@angular-eslint/use-lifecycle-interface": "warn",
+    "@angular-eslint/no-input-rename": "error",
+    "@angular-eslint/no-output-rename": "error",
+    "@angular-eslint/component-class-suffix": "error",
+    "@angular-eslint/directive-class-suffix": "error",
+    "@angular-eslint/component-selector": [
+      "error",
+      {
+        "type": "element",
+        "prefix": "ngvpc",
+        "style": "kebab-case"
+      }
+    ],
+    "@angular-eslint/directive-selector": [
+      "error",
+      {
+        "type": "attribute",
+        "prefix": "ngvpc",
+        "style": "camelCase"
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "*.spec.ts",
+        "*.mock.ts",
+        "**/test/**",
+        "**/mock/**"
+      ],
+      "rules": {
+        "no-console": "off",
+        "@typescript-eslint/no-explicit-any": "off",
+        "@typescript-eslint/no-unused-vars": "off"
+      }
+    }
+  ]
+}

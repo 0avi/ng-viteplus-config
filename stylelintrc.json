@@ -1,0 +1,21 @@
+{
+  "extends": ["stylelint-config-standard-scss", "stylelint-config-recess-order"],
+  "ignoreFiles": ["dist/**", "node_modules/**", ".angular/**"],
+  "rules": {
+    "color-no-invalid-hex": true,
+    "unit-no-unknown": true,
+    "property-no-unknown": true,
+    "declaration-block-no-duplicate-properties": [
+      true,
+      {
+        "ignore": ["consecutive-duplicates-with-different-values"]
+      }
+    ],
+    "color-named": "never",
+    "no-empty-source": null,
+    "no-descending-specificity": null,
+    "declaration-property-value-no-unknown": null,
+    "scss/no-global-function-names": null,
+    "scss/dollar-variable-pattern": null
+  }
+}
